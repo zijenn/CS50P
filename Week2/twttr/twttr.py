@@ -12,4 +12,7 @@ def shorten(word):
     return word
 
 
-main()
+if __name__ == "__main__":
+    main()
+
+
